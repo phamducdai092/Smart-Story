@@ -1,0 +1,6 @@
+[submodule "backend"]
+	path = backend
+	url = https://github.com/ducvui2003/android_spring_boot.git
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/BrianNguyen22/server-android-project.git
